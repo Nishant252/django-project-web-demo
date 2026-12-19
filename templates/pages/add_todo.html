@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+    <form>
+        <h2 class="mb-3 mt-2 text-center">Add Todo</h2>
+        <div class="mb-3">
+            <label for="name" class="form-label">Todo Name</label>
+            <input type="text" class="form-control" id="name" name="name">
+        </div>
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <textarea id="description" name="description" rows="4" cols="50" class="form-control" placeholder="Enter your message here..."></textarea>
+        </div>
+        <input type="submit" class="btn btn-primary w-50" name="addtodo"></input>
+    </form>
+
+{% endblock content %}

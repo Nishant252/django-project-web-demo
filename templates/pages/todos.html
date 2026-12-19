@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+    <table class="table table-success table-striped table-responsive">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Todo</th>
+                <th scope="col">Description</th>
+                <th scope="col">Status</th>
+                <th scope="col">Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td>Exercise</td>
+                <td>Need to do exercise for 5 AM to 7 AM</td>
+                <td>Done</td>
+                <td>
+                    <a class="btn btn-primary px-1 py-2">Update</a>
+                    <a class="btn btn-primary px-1 py-2">Delete</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+{% endblock content %}
